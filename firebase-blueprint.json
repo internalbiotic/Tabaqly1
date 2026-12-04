@@ -1,0 +1,280 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user profile, preferences, age/guardian flags, and nutrition plan settings for Tabaqly.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the profile owner."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name."
+        },
+        "birthYear": {
+          "type": "integer",
+          "description": "User birth year used with birthMonth and birthDay to determine age."
+        },
+        "birthMonth": {
+          "type": "integer",
+          "description": "User birth month (1-12)."
+        },
+        "birthDay": {
+          "type": "integer",
+          "description": "User birth day of month (1-31)."
+        },
+        "underEighteen": {
+          "type": "boolean",
+          "description": "True if user is under 18 based on full date of birth."
+        },
+        "guardianPermissionGranted": {
+          "type": "boolean",
+          "description": "True if an under-18 user checked the parent/guardian permission checkbox."
+        },
+        "onboardingCompleted": {
+          "type": "boolean",
+          "description": "Whether onboarding has been completed."
+        },
+        "hideNutritionDetails": {
+          "type": "boolean",
+          "description": "User preference to hide nutrition numbers on menu cards."
+        },
+        "languageCode": {
+          "type": "string",
+          "enum": ["en", "ar"],
+          "description": "Preferred app language code."
+        },
+        "helpGoals": {
+          "type": "array",
+          "description": "Selected goals for using Tabaqly."
+        },
+        "diningFrequency": {
+          "type": "string",
+          "description": "How often the user eats out per week."
+        },
+        "hardestPart": {
+          "type": "string",
+          "description": "Hardest challenge when eating out."
+        },
+        "orderingHabit": {
+          "type": "string",
+          "description": "How the user usually chooses what to order."
+        },
+        "planSource": {
+          "type": "string",
+          "description": "Selected nutrition or dietary plan source."
+        },
+        "eatingStyles": {
+          "type": "array",
+          "description": "Dietary styles and requirements."
+        },
+        "lovedCategories": {
+          "type": "array",
+          "description": "Preferred food categories."
+        },
+        "lovedFoods": {
+          "type": "array",
+          "description": "Individual loved food choices selected inside categories."
+        },
+        "avoidedFoods": {
+          "type": "array",
+          "description": "Avoided foods, allergens, or intolerances."
+        },
+        "usefulMealIds": {
+          "type": "array",
+          "description": "Meal IDs marked useful by the user to improve recommendations."
+        },
+        "dislikedMealIds": {
+          "type": "array",
+          "description": "Meal IDs marked not-for-me by the user."
+        },
+        "preferredNeighborhood": {
+          "type": "string",
+          "description": "Fallback area or city in Egypt for restaurant discovery."
+        },
+        "targetCalories": {
+          "type": "integer",
+          "description": "Optional daily calorie target (adult estimate or user-entered professional plan)."
+        },
+        "targetProteinG": {
+          "type": "integer",
+          "description": "Optional daily protein target in grams."
+        },
+        "targetCarbsG": {
+          "type": "integer",
+          "description": "Optional daily carbs target in grams."
+        },
+        "targetFatG": {
+          "type": "integer",
+          "description": "Optional daily fat target in grams."
+        },
+        "planLabel": {
+          "type": "string",
+          "enum": ["NONE", "USER_ENTERED", "ESTIMATED"],
+          "description": "Provenance label for active nutrition targets."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when last updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "birthYear",
+        "underEighteen",
+        "guardianPermissionGranted",
+        "onboardingCompleted",
+        "hideNutritionDetails",
+        "languageCode",
+        "planLabel",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FavoriteRestaurant": {
+      "title": "FavoriteRestaurant",
+      "description": "User-saved favorite restaurant in Egypt.",
+      "type": "object",
+      "properties": {
+        "restaurantId": {
+          "type": "string",
+          "description": "Identifier of the restaurant."
+        },
+        "restaurantNameEn": {
+          "type": "string",
+          "description": "English restaurant name."
+        },
+        "restaurantNameAr": {
+          "type": "string",
+          "description": "Arabic restaurant name."
+        },
+        "cuisineEn": {
+          "type": "string",
+          "description": "English cuisine label."
+        },
+        "cuisineAr": {
+          "type": "string",
+          "description": "Arabic cuisine label."
+        },
+        "neighborhoodEn": {
+          "type": "string",
+          "description": "English neighborhood label."
+        },
+        "neighborhoodAr": {
+          "type": "string",
+          "description": "Arabic neighborhood label."
+        },
+        "demoData": {
+          "type": "boolean",
+          "description": "Whether this restaurant entry comes from demo dataset."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when saved (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "restaurantId",
+        "restaurantNameEn",
+        "restaurantNameAr",
+        "cuisineEn",
+        "cuisineAr",
+        "neighborhoodEn",
+        "neighborhoodAr",
+        "demoData",
+        "createdAt"
+      ]
+    },
+    "SavedMeal": {
+      "title": "SavedMeal",
+      "description": "User-saved restaurant meal.",
+      "type": "object",
+      "properties": {
+        "mealKey": {
+          "type": "string",
+          "description": "Unique key for the saved meal."
+        },
+        "mealId": {
+          "type": "string",
+          "description": "Identifier of the menu item."
+        },
+        "restaurantId": {
+          "type": "string",
+          "description": "Identifier of the restaurant."
+        },
+        "mealNameEn": {
+          "type": "string",
+          "description": "English meal name."
+        },
+        "mealNameAr": {
+          "type": "string",
+          "description": "Arabic meal name."
+        },
+        "restaurantNameEn": {
+          "type": "string",
+          "description": "English restaurant name."
+        },
+        "restaurantNameAr": {
+          "type": "string",
+          "description": "Arabic restaurant name."
+        },
+        "category": {
+          "type": "string",
+          "description": "Food category name."
+        },
+        "priceEgp": {
+          "type": "integer",
+          "description": "Optional meal price in EGP."
+        },
+        "caloriesKcal": {
+          "type": "integer",
+          "description": "Optional meal calories if supported by reliable data."
+        },
+        "demoData": {
+          "type": "boolean",
+          "description": "Whether this meal entry comes from demo dataset."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when saved."
+        }
+      },
+      "required": [
+        "mealKey",
+        "mealId",
+        "restaurantId",
+        "mealNameEn",
+        "mealNameAr",
+        "restaurantNameEn",
+        "restaurantNameAr",
+        "category",
+        "demoData",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profile, preferences, and dietary plan settings owned by userId."
+    },
+    "/users/{userId}/favorites/{restaurantId}": {
+      "schema": { "$ref": "#/entities/FavoriteRestaurant" },
+      "description": "Favorite restaurants saved by the user."
+    },
+    "/users/{userId}/savedMeals/{mealKey}": {
+      "schema": { "$ref": "#/entities/SavedMeal" },
+      "description": "Meals saved by the user."
+    }
+  }
+}

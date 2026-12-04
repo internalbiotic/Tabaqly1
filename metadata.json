@@ -1,0 +1,6 @@
+{
+  "name": "Tabaqly",
+  "description": "Find restaurant meals in Egypt that fit your food preferences and dietary plan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

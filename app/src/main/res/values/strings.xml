@@ -1,0 +1,424 @@
+<resources>
+    <string name="app_name">Tabaqly</string>
+
+    <!-- Navigation -->
+    <string name="nav_discover">Discover</string>
+    <string name="nav_for_you">For You</string>
+    <string name="nav_menu_scan">Menu Scan</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Welcome & Auth -->
+    <string name="welcome_kicker">Welcome to</string>
+    <string name="welcome_title">Eat out with clarity</string>
+    <string name="welcome_subtitle">Find meals that fit your plan at the places you love.</string>
+    <string name="welcome_hero_cd">Dining table with grilled dishes, fresh salads, and bread</string>
+    <string name="welcome_get_started">Get Started</string>
+    <string name="welcome_preview_restaurant">Zooba Zamalek</string>
+    <string name="welcome_preview_meta">Local Kitchen • Zamalek • 0.8 km</string>
+    <string name="welcome_preview_dish">Baladi Ful with Olive Oil &amp; Lemon</string>
+    <string name="welcome_preview_macros">430 kcal • 18g Protein • 56g Carbs • 14g Fat</string>
+    <string name="welcome_preview_badge">Sample Recommendation</string>
+    <string name="welcome_preview_logo_cd">Tabaqly logo</string>
+    <string name="welcome_preview_mockup_cd">Tabaqly restaurant menu preview showing Zooba Zamalek meals</string>
+    <string name="welcome_preview_ful_short">Slow-simmered fava beans with olive oil, cumin &amp; baladi bread.</string>
+    <string name="welcome_preview_koshary_short">Lentils, rice, chickpeas, pasta &amp; spiced tomato sauce.</string>
+    <string name="welcome_preview_fits_plan">Fits Plan</string>
+    <string name="welcome_preview_cal">Cal</string>
+    <string name="welcome_preview_protein">Protein</string>
+    <string name="welcome_preview_carbs">Carbs</string>
+    <string name="welcome_preview_fat">Fat</string>
+    <string name="welcome_preview_grams">%1$dg</string>
+    <string name="sign_in_google">Continue with Google</string>
+    <string name="email_auth_note_title">Email Sign-In</string>
+    <string name="email_auth_note_body">Google Sign-In is active for this prototype. Email and password sign-in can be enabled in the Firebase Console authentication settings.</string>
+    <string name="continue_as_guest">Explore prototype without account</string>
+    <string name="guest_mode_notice">You can browse sample restaurants right away. Sign in with Google whenever you want to save your profile or favorites.</string>
+    <string name="privacy_summary_title">Minimal data &amp; clear control</string>
+    <string name="privacy_summary_body">Tabaqly stores only your onboarding preferences, saved favorites, and optional plan values. You can edit or delete your account and data anytime.</string>
+    <string name="auth_error_generic">Could not complete sign-in. Please try again.</string>
+    <string name="auth_cancelled">Sign-in was cancelled. Tap Continue with Google when ready.</string>
+    <string name="guest_save_required_title">Account needed to save</string>
+    <string name="guest_save_required_body">Create or sign in with a Google account to save your profile, nutrition plan, and favorite restaurants.</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">Back</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_finish">Finish setup</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_save">Save changes</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_close">Close</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_clear_filters">Clear filters</string>
+    <string name="currency_egp">%1$d EGP</string>
+    <string name="price_range_egp">%1$d–%2$d EGP</string>
+    <string name="distance_km">%1$.1f km</string>
+    <string name="step_progress">Step %1$d of %2$d</string>
+
+    <!-- Onboarding Questions -->
+    <string name="onb_q1_title">What would you like help with?</string>
+    <string name="onb_q1_subtitle">Select one or more goals to tailor Tabaqly.</string>
+    <string name="goal_find_plan">Find meals that fit my plan</string>
+    <string name="goal_compare_choices">Compare restaurant choices</string>
+    <string name="goal_discover_nearby">Discover nearby restaurants</string>
+    <string name="goal_other">Other</string>
+    <string name="goal_other_hint">Tell us what you are looking for</string>
+
+    <string name="onb_q2_title">How often do you eat out each week?</string>
+    <string name="freq_rarely">Rarely (1–2 times a month)</string>
+    <string name="freq_one_two">1–2 times a week</string>
+    <string name="freq_three_five">3–5 times a week</string>
+    <string name="freq_most_days">Most days of the week</string>
+
+    <string name="onb_q3_title">When eating out, what is the hardest part?</string>
+    <string name="hard_matching_plan">Finding meals that fit my plan</string>
+    <string name="hard_ingredients">Knowing hidden ingredients &amp; sauces</string>
+    <string name="hard_social">Choosing with family or friends</string>
+    <string name="hard_budget_distance">Balancing price, taste, and distance</string>
+
+    <string name="onb_q4_title">How do you usually choose what to order?</string>
+    <string name="order_cravings">What I am craving in the moment</string>
+    <string name="order_favorites">Familiar favorites I already know</string>
+    <string name="order_price_portion">Price and portion value</string>
+    <string name="order_nutrition">Ingredients and nutrition information</string>
+
+    <string name="onb_q5_title">What nutrition or dietary plan are you following?</string>
+    <string name="plan_professional">I have a plan from a qualified professional</string>
+    <string name="plan_exploring">I am exploring options</string>
+    <string name="plan_balanced">Balanced everyday eating</string>
+    <string name="plan_prefer_not">Prefer not to say</string>
+
+    <string name="onb_q6_title">What eating style or dietary requirements should we consider?</string>
+    <string name="style_no_specific">No specific restrictions</string>
+    <string name="style_vegetarian">Vegetarian</string>
+    <string name="style_vegan">Vegan</string>
+    <string name="style_pescatarian">Pescatarian</string>
+    <string name="style_high_protein">Higher-protein focus</string>
+    <string name="style_lower_carb">Lower-carb focus</string>
+    <string name="style_mediterranean">Mediterranean</string>
+    <string name="style_gluten_conscious">Gluten-conscious</string>
+    <string name="style_dairy_conscious">Dairy-conscious</string>
+
+    <string name="onb_q7_title">Pick your favorite restaurants</string>
+    <string name="onb_q7_subtitle">Select one or more places you enjoy.</string>
+
+    <string name="onb_q8_title">What kinds of food do you love?</string>
+    <string name="onb_q8_subtitle">Open a category to pick specific foods, or skip any category you prefer.</string>
+    <string name="food_cat_selected_count">%1$d selected</string>
+    <string name="food_cat_optional_hint">Tap to open</string>
+    <string name="cat_main_dishes">Main dishes</string>
+    <string name="cat_proteins">Proteins</string>
+    <string name="cat_breakfast">Breakfast</string>
+    <string name="cat_sides">Sides</string>
+    <string name="cat_drinks">Drinks</string>
+    <string name="cat_dessert">Dessert</string>
+
+    <string name="onb_q9_title">What foods or ingredients do you avoid?</string>
+    <string name="onb_q9_subtitle">Select allergies, intolerances, or ingredients to filter out.</string>
+    <string name="avoid_peanuts">Peanuts</string>
+    <string name="avoid_tree_nuts">Tree nuts</string>
+    <string name="avoid_sesame">Sesame / Tahini</string>
+    <string name="avoid_dairy">Dairy / Lactose</string>
+    <string name="avoid_eggs">Eggs</string>
+    <string name="avoid_gluten">Wheat / Gluten</string>
+    <string name="avoid_soy">Soy</string>
+    <string name="avoid_shellfish">Shellfish</string>
+    <string name="avoid_fish">Fish</string>
+    <string name="avoid_spicy">Very spicy food</string>
+    <string name="avoid_red_meat">Red meat</string>
+    <string name="allergen_notice_title">Allergen &amp; cross-contact notice</string>
+    <string name="allergen_notice_body">Restaurant allergen information must always be confirmed directly with the restaurant before ordering. Shared kitchens may carry cross-contact risks.</string>
+
+    <!-- Birth Year & Guardian Permission -->
+    <string name="birth_year_title">When were you born?</string>
+    <string name="birth_year_subtitle">Select your day, month, and year of birth.</string>
+    <string name="dob_day_label">Day</string>
+    <string name="dob_month_label">Month</string>
+    <string name="dob_year_label">Year</string>
+    <string name="birth_year_label">Birth year</string>
+    <string name="birth_year_select_prompt">Select date of birth</string>
+    <string name="birth_year_under18_hint">If you’re under 18, you’ll need permission from a parent or legal guardian.</string>
+    <string name="guardian_checkbox_label">My parent or legal guardian has given me permission to use Tabaqly.</string>
+    <string name="guardian_clarity_note">Checking this box confirms you have permission to browse restaurants and set food preferences. It does not independently verify parent identity.</string>
+    <string name="under18_ready_title">You’re ready to explore</string>
+    <string name="under18_nutrition_notice">For nutrition targets while you’re under 18, follow guidance from your parent or guardian and a qualified health professional.</string>
+    <string name="under18_pro_plan_title">Optional: Enter plan values from your qualified professional</string>
+    <string name="under18_pro_plan_subtitle">If your qualified health professional gave you menu-filtering numbers, enter them below. They are saved as user-entered and used only to filter menu options.</string>
+    <string name="guardian_required_error">Please confirm parent or guardian permission to continue.</string>
+
+    <!-- Adult Nutrition Setup (18+) -->
+    <string name="adult_setup_title">Nutrition targets (18+ only)</string>
+    <string name="adult_setup_subtitle">Tabaqly is not a doctor or dietitian. Choose how you would like to continue.</string>
+    <string name="adult_mode_professional">Use targets from my professional</string>
+    <string name="adult_mode_professional_sub">Enter calories and macros you already have</string>
+    <string name="adult_mode_estimate">Calculate an adult estimate</string>
+    <string name="adult_mode_estimate_sub">Uses standard equations with editable results</string>
+    <string name="adult_mode_skip">Browse without targets for now</string>
+    <string name="adult_mode_skip_sub">Focus on food preferences and local menus</string>
+    <string name="adult_height_title">How tall are you?</string>
+    <string name="adult_current_weight_title">What’s your current weight?</string>
+    <string name="adult_goal_weight_title">What’s your goal weight?</string>
+    <string name="adult_timeline_title">Your timeline</string>
+    <string name="adult_activity_title">How active are you?</string>
+    <string name="adult_gender_title">Choose your gender</string>
+    <string name="adult_estimate_review_title">Your adult estimate</string>
+    <string name="unit_cm_value">%1$d cm</string>
+    <string name="unit_kg_value">%1$.1f kg</string>
+    <string name="timeline_4_weeks">4 weeks</string>
+    <string name="timeline_8_weeks">8 weeks</string>
+    <string name="timeline_12_weeks">12 weeks</string>
+    <string name="timeline_16_weeks">16 weeks</string>
+    <string name="timeline_24_weeks">24 weeks</string>
+    <string name="timeline_maintain">Maintain / No timeline</string>
+    <string name="field_height_cm">Height (cm)</string>
+    <string name="field_height_why">Used in standard energy equations alongside weight.</string>
+    <string name="field_current_weight_kg">Current weight (kg)</string>
+    <string name="field_current_weight_why">Used to estimate baseline daily energy needs.</string>
+    <string name="field_goal_weight_kg">Goal weight (kg)</string>
+    <string name="field_goal_weight_why">Helps check whether your planned pace is realistic and safe.</string>
+    <string name="field_timeline_weeks">Timeline (weeks)</string>
+    <string name="field_timeline_why">Used to ensure gentle, sustainable weekly pacing.</string>
+    <string name="field_activity_level">Activity level</string>
+    <string name="field_gender_optional">Gender for BMR formula (optional)</string>
+    <string name="field_gender_why">Standard Mifflin-St Jeor equations include a sex constant; choosing Prefer not to say uses a neutral midpoint.</string>
+    <string name="gender_prefer_not">Prefer not to say</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_male">Male</string>
+    <string name="activity_sedentary">Mostly seated / desk work</string>
+    <string name="activity_light">Light movement (1–2 days/week)</string>
+    <string name="activity_moderate">Moderate activity (3–4 days/week)</string>
+    <string name="activity_active">Active (5+ days/week)</string>
+    <string name="activity_very_active">Very active / physical job</string>
+    <string name="calculate_estimate_btn">Calculate adult estimate</string>
+    <string name="unsafe_goal_title">Let’s pause on calculating a target</string>
+    <string name="unsafe_goal_body">The goal weight or timeline entered suggests a rapid change or very low intake. For your safety, Tabaqly does not calculate extreme targets—please consult a qualified healthcare professional or registered dietitian for personalized guidance.</string>
+    <string name="estimate_disclaimer">These values are estimates only and can differ from your actual needs. You can edit them anytime or replace them with targets from a qualified professional.</string>
+    <string name="field_calories">Daily calories (kcal)</string>
+    <string name="field_protein">Protein (g)</string>
+    <string name="field_carbs">Carbs (g)</string>
+    <string name="field_fat">Fat (g)</string>
+    <string name="validation_height_error">Enter a height between 120 and 230 cm.</string>
+    <string name="validation_weight_error">Enter a weight between 35 and 250 kg.</string>
+    <string name="validation_timeline_error">Enter a timeline between 1 and 104 weeks.</string>
+    <string name="validation_calories_error">Enter calories between 1000 and 6000 kcal.</string>
+
+    <!-- Provenance Labels -->
+    <string name="label_verified_restaurant">Verified Restaurant Data</string>
+    <string name="label_geoapify_osm">Live Nearby (OSM)</string>
+    <string name="label_calculated_recipe">Calculated Recipe Estimate</string>
+    <string name="label_user_entered">User-Entered (Not Medically Verified)</string>
+    <string name="label_estimated">Estimated (Not Medical Advice)</string>
+    <string name="label_demo_data">Demo Dataset</string>
+    <string name="label_scanned_unverified">Scanned Menu (Unverified)</string>
+
+    <string name="provenance_explain_verified">Provided directly by the restaurant or its published nutrition guide.</string>
+    <string name="provenance_explain_geoapify">Real place details from Geoapify and OpenStreetMap contributors. Menu dishes and nutrition are not included.</string>
+    <string name="provenance_explain_calculated">Calculated from a standard recipe; actual restaurant preparation and portion sizes may vary.</string>
+    <string name="provenance_explain_user">Entered by you for personal menu filtering. Not independently verified.</string>
+    <string name="provenance_explain_estimated">Estimated using standard formulas. Actual portions and ingredients can differ.</string>
+    <string name="provenance_explain_demo">Prototype demo dataset entry for browsing and comparison only.</string>
+    <string name="provenance_explain_scanned">Dish name read from a menu photo. Ingredients, portion size, and nutrition are not verified from a photo.</string>
+    <string name="provenance_explain_unavailable">Reliable nutrition figures are not available for this item.</string>
+
+    <!-- Discovery & Maps -->
+    <string name="discover_title">Discover</string>
+    <string name="search_area_hint">Search Egyptian area or restaurant</string>
+    <string name="view_list">List</string>
+    <string name="view_map">Map</string>
+    <string name="use_my_location">Use location</string>
+    <string name="action_refresh_location">Refresh location</string>
+    <string name="loading_obtaining_location">Obtaining your current location…</string>
+    <string name="loading_nearby_places">Searching for nearby places…</string>
+    <string name="searching_near_area">Searching near %1$s</string>
+    <string name="searching_near_coordinates">Searching near %.4f, %.4f</string>
+    <string name="searching_query_in_egypt">Showing matches in Egypt for “%1$s”</string>
+    <string name="reverse_geocode_unavailable">Area name unavailable for these coordinates</string>
+    <string name="radius_km_pill">%1$d km</string>
+    <string name="location_permission_banner">Allow location access to search nearby in Egypt, or choose an Egyptian area below.</string>
+    <string name="location_denied_banner">Location access was declined. Please choose an Egyptian area below or search for one above.</string>
+    <string name="location_unavailable_banner">Could not obtain a fresh location right now. Tap Refresh location or choose an Egyptian area below.</string>
+    <string name="location_imprecise_banner">The location fix was too imprecise (%1$s). Allow Precise location or choose an Egyptian area below.</string>
+    <string name="location_outside_egypt_banner">Tabaqly only searches restaurants in Egypt. Your current coordinates are outside Egypt—please choose an Egyptian area below.</string>
+    <string name="area_not_found_banner">Could not find “%1$s” in Egypt. Choose an Egyptian area below or enable location.</string>
+    <string name="location_prompt_title">Choose an Egyptian area</string>
+    <string name="location_prompt_choose_area">Search an Egyptian neighborhood or restaurant above, or pick an area:</string>
+    <string name="no_matching_restaurants_egypt">No matching restaurants found in Egypt</string>
+    <string name="no_matching_restaurants_egypt_body">No matching places were found in Egypt for “%1$s”. Try another name or choose an Egyptian area below.</string>
+    <string name="demo_data_banner">Demo catalog mode: showing sample dataset restaurants within %1$d km of %2$s (not live nearby results).</string>
+    <string name="switch_to_live_search_btn">Use live Geoapify search</string>
+    <string name="browse_demo_areas_btn">Browse demo areas (sample data)</string>
+    <string name="choose_another_area_btn">Choose another area</string>
+    <string name="expand_radius_btn">Expand to %1$d km</string>
+    <string name="osm_attribution_text">© OpenStreetMap contributors</string>
+    <string name="geoapify_osm_attribution_text">Powered by Geoapify • © OpenStreetMap contributors</string>
+    <string name="map_demo_pins_badge">Demo Restaurant Pins</string>
+    <string name="map_live_pins_badge">Nearby Places</string>
+    <string name="map_demo_pin_prefix">Demo</string>
+    <string name="osm_prototype_usage_notice">Map uses OpenStreetMap tiles via MapLibre. Do not rely on OSM public tile servers for heavy production traffic.</string>
+    <string name="map_tile_offline_notice">Map tiles could not load right now. Nearby pins and list view remain available.</string>
+    <string name="map_zoom_in_cd">Zoom in</string>
+    <string name="map_zoom_out_cd">Zoom out</string>
+    <string name="map_recenter_cd">Recenter map</string>
+    <string name="filter_favorites_only">Favorites</string>
+    <string name="filter_open_now">Open now</string>
+    <string name="filter_distance">Search radius</string>
+    <string name="filter_price">Price tier</string>
+    <string name="filter_cuisine">Cuisine</string>
+    <string name="status_open">Open now</string>
+    <string name="status_closed">Closed</string>
+    <string name="status_hours_unknown">Hours unavailable</string>
+    <string name="empty_restaurants_title">No nearby places found</string>
+    <string name="empty_restaurants_body">No places were found within %1$d km of %2$s. Expand the search radius or choose another area.</string>
+
+    <!-- Restaurant & Menu Details -->
+    <string name="open_in_maps">Open in Maps</string>
+    <string name="call_restaurant">Call</string>
+    <string name="visit_website">Website</string>
+    <string name="menu_section_title">Menu options</string>
+    <string name="portion_label">Portion: %1$s</string>
+    <string name="ingredients_label">Ingredients: %1$s</string>
+    <string name="nutrition_unavailable">Nutrition information unavailable</string>
+    <string name="nutrition_hidden_placeholder">Nutrition details hidden (toggle in For You or Profile)</string>
+    <string name="compare_with_plan">Compare with plan</string>
+    <string name="compare_sheet_title">Meal vs. Your Saved Targets</string>
+    <string name="compare_no_plan">No saved targets yet. Add your professional plan or adult estimate in Profile to compare meals.</string>
+    <string name="compare_share_of_day">%1$d%% of daily target</string>
+    <string name="customization_title">Practical customization ideas</string>
+    <string name="nutrition_macros_format">%1$d kcal • %2$dg P • %3$dg C • %4$dg F</string>
+    <string name="nutrition_badge_verified">Verified</string>
+    <string name="nutrition_badge_estimated">Estimated</string>
+    <string name="nutrition_macros_approx_format">~%1$d kcal • ~%2$dg P • ~%3$dg C • ~%4$dg F (approx.)</string>
+    <string name="nutrition_macros_range_format">~%1$d–%2$d kcal (approx.) • %3$d–%4$dg P • %5$d–%6$dg C • %7$d–%8$dg F</string>
+    <string name="nutrition_estimate_vary_note">Estimated values — portions and restaurant recipes vary. Informational only, not medical advice.</string>
+    <string name="nutrition_verified_info_note">Informational nutrition data from verified Egyptian source.</string>
+    <string name="nutrition_source_label">Source: %1$s</string>
+    <string name="nutrition_market_label">Market: %1$s</string>
+    <string name="nutrition_serving_label">Serving: %1$s</string>
+    <string name="nutrition_updated_label">Updated: %1$s</string>
+    <string name="menu_scraped_updated_label">Menu updated: %1$s</string>
+    <string name="nutrition_loading_status">Checking nutrition…</string>
+    <string name="nutrition_refresh_btn">Refresh nutrition</string>
+    <string name="nutrition_check_btn">Estimate nutrition</string>
+    <string name="nutrition_stale_label">May be outdated</string>
+
+    <!-- Cravings & Discovery Filters -->
+    <string name="craving_section_title">Craving or occasion</string>
+    <string name="craving_savory">Something savory</string>
+    <string name="craving_quick_meal">Quick meal</string>
+    <string name="craving_light_fresh">Light &amp; fresh</string>
+    <string name="craving_hearty">Hearty meal</string>
+    <string name="craving_dessert">Dessert</string>
+    <string name="filter_button_label">Filters</string>
+    <string name="filter_button_count">Filters (%1$d)</string>
+    <string name="filter_saved_preferences">My saved preferences</string>
+    <string name="filter_restaurant">Restaurant</string>
+    <string name="filter_all_restaurants">All restaurants</string>
+    <string name="filter_food_category">Food category</string>
+    <string name="filter_all_categories">All categories</string>
+    <string name="filter_all_cuisines">All cuisines</string>
+    <string name="filter_all_prices">Any price</string>
+    <string name="filter_area_label">Egyptian area, neighborhood, or city</string>
+    <string name="filter_area_placeholder">e.g. Zamalek, Maadi, Obour</string>
+
+    <!-- Recommendations & Meal Actions -->
+    <string name="for_you_title">Meals picked for you</string>
+    <string name="for_you_subtitle_adult">Matched to your preferences, avoided ingredients, and saved targets.</string>
+    <string name="for_you_subtitle_under18">Matched to your food preferences and any user-entered professional plan.</string>
+    <string name="hide_nutrition_toggle">Hide nutrition details</string>
+    <string name="empty_recommendations_title">No meals match all filters</string>
+    <string name="empty_recommendations_body">Adjust your category, craving, radius, or avoided-ingredient filters to explore more options.</string>
+    <string name="for_you_live_no_menus_title">Nearby places found—dish menus need lookup</string>
+    <string name="for_you_live_no_menus_body">Live places from Geoapify do not include dish-level menus or nutrition yet. Scan or search a dish in Menu Scan, or preview sample Egyptian menus for areas within range.</string>
+    <string name="open_menu_scan_btn">Open Menu Scan</string>
+    <string name="save_meal_action">Save meal</string>
+    <string name="saved_meal_badge">Saved meal</string>
+    <string name="save_restaurant_cd">Save restaurant</string>
+    <string name="feedback_useful">Useful</string>
+    <string name="feedback_useful_active">Marked useful</string>
+    <string name="feedback_not_for_me">Not for me</string>
+
+    <!-- Menu Lookup & Photo Scan -->
+    <string name="menu_scan_title">Menu Lookup &amp; Scan</string>
+    <string name="menu_scan_subtitle">Search restaurants and dishes, or scan a menu photo to review visible items before matching.</string>
+    <string name="menu_manual_search_hint">Search restaurant or dish name (e.g., Shawarma, Zooba)</string>
+    <string name="menu_manual_results_title">Matching dishes &amp; menus</string>
+    <string name="menu_photo_section_title">Menu photo scan</string>
+    <string name="menu_photo_section_body">Upload a clear menu photo. Tabaqly extracts visible dish names and prices only—never guessed ingredients or calories.</string>
+    <string name="menu_pick_photo_btn">Choose menu photo</string>
+    <string name="menu_change_photo_btn">Change photo</string>
+    <string name="menu_analyze_photo_btn">Extract visible dishes</string>
+    <string name="menu_analyzing_status">Reading visible dish names from photo…</string>
+    <string name="menu_review_title">Review extracted dishes before using</string>
+    <string name="menu_review_disclaimer">Photos cannot reveal hidden ingredients, oils, portion weights, calories, or macros. Uncheck items you do not need or edit names below.</string>
+    <string name="menu_review_restaurant_guess">Possible restaurant detected: %1$s</string>
+    <string name="menu_review_link_restaurant">Match against restaurant (optional)</string>
+    <string name="menu_review_dish_hint">Dish name</string>
+    <string name="menu_review_use_btn">Use %1$d selected items</string>
+    <string name="menu_review_empty">No readable dish names were detected. Try a clearer photo or search/add a dish manually below.</string>
+    <string name="menu_confirmed_title">Matched &amp; reviewed menu items</string>
+    <string name="menu_matched_badge">Matched to menu</string>
+    <string name="menu_unverified_badge">Photo item (details unavailable)</string>
+    <string name="menu_manual_fallback_title">Manual dish check</string>
+    <string name="menu_manual_fallback_hint">Type a dish name from a menu</string>
+    <string name="menu_manual_fallback_btn">Check dish</string>
+    <string name="menu_scan_error_prefix">Could not scan photo automatically. Use manual search or add a dish below. (%1$s)</string>
+
+    <!-- Meal Detail Screen -->
+    <string name="meal_detail_title">Meal details</string>
+    <string name="meal_why_suggested_title">Why this appears</string>
+    <string name="meal_portion_title">Portion information</string>
+    <string name="meal_portion_unavailable">Portion weight or size unavailable</string>
+    <string name="meal_ingredients_title">Known ingredients</string>
+    <string name="meal_ingredients_unavailable">Detailed ingredient list unavailable</string>
+    <string name="meal_nutrition_section_title">Nutrition facts</string>
+    <string name="meal_nutrition_source_title">Data source &amp; reliability</string>
+    <string name="meal_plan_compare_title">Comparison with your saved plan</string>
+    <string name="meal_view_restaurant_btn">Open restaurant menu</string>
+    <string name="meal_fiber_grams">Fiber: %1$dg</string>
+    <string name="meal_price_unavailable">Price unavailable</string>
+    <string name="meal_save_btn">Save meal</string>
+    <string name="meal_saved_btn">Meal saved</string>
+
+    <!-- Saved -->
+    <string name="saved_title">Saved &amp; Plan</string>
+    <string name="saved_meals_section_title">Saved meals</string>
+    <string name="saved_meals_empty_title">No saved meals yet</string>
+    <string name="saved_meals_empty_body">Tap the bookmark icon on any meal in For You or Meal Details to keep it handy.</string>
+    <string name="saved_restaurants_section_title">Saved restaurants</string>
+    <string name="saved_empty_title">No saved restaurants yet</string>
+    <string name="saved_empty_body">Tap the heart on any restaurant in Discover to save it for quick access.</string>
+    <string name="saved_plan_card_title">Your active plan values</string>
+    <string name="remove_saved_meal_cd">Remove saved meal</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">Profile &amp; Settings</string>
+    <string name="language_section_title">Language / اللغة</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+    <string name="preferences_section_title">Food preferences &amp; plan</string>
+    <string name="quick_edit_preferences_btn">Quick edit preferences &amp; avoided foods</string>
+    <string name="quick_edit_favorites_btn">Quick edit favorite restaurants</string>
+    <string name="quick_edit_preferences_title">Quick edit preferences</string>
+    <string name="quick_edit_favorites_title">Favorite restaurants</string>
+    <string name="quick_edit_styles_label">Eating style</string>
+    <string name="quick_edit_avoid_label">Ingredients to avoid</string>
+    <string name="edit_onboarding_btn">Run full onboarding questions</string>
+    <string name="edit_plan_btn">Edit nutrition plan values</string>
+    <string name="feedback_summary_title">Recommendation feedback</string>
+    <string name="feedback_summary_counts">%1$d marked useful • %2$d hidden</string>
+    <string name="feedback_reset_btn">Reset meal feedback</string>
+    <string name="privacy_section_title">How Tabaqly uses your data</string>
+    <string name="privacy_location_explain">• Location: Used only when you grant permission to find nearby restaurants. Otherwise, you can search manually by neighborhood or city.</string>
+    <string name="privacy_account_explain">• Account: Used to sign you in with Google and save your preferences and favorite restaurants.</string>
+    <string name="privacy_nutrition_explain">• Nutrition &amp; age: Your date of birth checks whether guardian permission is needed. Under-18 profiles never calculate weight or calorie targets. Adult estimates use standard equations and are not medical advice.</string>
+    <string name="sign_out_btn">Sign out</string>
+    <string name="delete_account_btn">Delete account &amp; profile data</string>
+    <string name="delete_confirm_title">Delete your account?</string>
+    <string name="delete_confirm_body">This permanently removes your Tabaqly profile, nutrition preferences, and saved favorites from cloud storage and deletes your account.</string>
+    <string name="delete_confirm_action">Delete permanently</string>
+    <string name="delete_reauth_required">For security, please sign out and sign back in with Google before deleting your account.</string>
+    <string name="account_guest_label">Guest preview session</string>
+    <string name="account_signed_in_as">Signed in as %1$s</string>
+</resources>

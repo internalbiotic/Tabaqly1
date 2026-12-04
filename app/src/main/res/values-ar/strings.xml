@@ -1,0 +1,424 @@
+<resources>
+    <string name="app_name">طبقلي</string>
+
+    <!-- Navigation -->
+    <string name="nav_discover">استكشف</string>
+    <string name="nav_for_you">لك</string>
+    <string name="nav_menu_scan">فحص القائمة</string>
+    <string name="nav_saved">المحفوظة</string>
+    <string name="nav_profile">حسابي</string>
+
+    <!-- Welcome & Auth -->
+    <string name="welcome_kicker">أهلاً بك في</string>
+    <string name="welcome_title">اختار أكلك في المطاعم بوضوح</string>
+    <string name="welcome_subtitle">اعثر على وجبات تناسب خطتك في الأماكن التي تحبها.</string>
+    <string name="welcome_hero_cd">مائدة تحتوي على مشويات وسلطات طازجة وخبز</string>
+    <string name="welcome_get_started">ابدأ الآن</string>
+    <string name="welcome_preview_restaurant">زوبا الزمالك</string>
+    <string name="welcome_preview_meta">مطبخ محلي • الزمالك • ٠.٨ كم</string>
+    <string name="welcome_preview_dish">فول بلدي بزيت الزيتون والليمون</string>
+    <string name="welcome_preview_macros">٤٣٠ سعر • ١٨جم بروتين • ٥٦جم كارب • ١٤جم دهون</string>
+    <string name="welcome_preview_badge">ترشيح تجريبي</string>
+    <string name="welcome_preview_logo_cd">شعار طبقلي</string>
+    <string name="welcome_preview_mockup_cd">معاينة قائمة مطعم زوبا الزمالك في تطبيق طبقلي</string>
+    <string name="welcome_preview_ful_short">فول مدمس بزيت الزيتون والكمون مع عيش بلدي.</string>
+    <string name="welcome_preview_koshary_short">عدس وأرز وحمص ومكرونة وصلصة طماطم متبلة.</string>
+    <string name="welcome_preview_fits_plan">يناسب خطتك</string>
+    <string name="welcome_preview_cal">سعر</string>
+    <string name="welcome_preview_protein">بروتين</string>
+    <string name="welcome_preview_carbs">كارب</string>
+    <string name="welcome_preview_fat">دهون</string>
+    <string name="welcome_preview_grams">%1$dجم</string>
+    <string name="sign_in_google">المتابعة باستخدام Google</string>
+    <string name="email_auth_note_title">تسجيل الدخول بالبريد الإلكتروني</string>
+    <string name="email_auth_note_body">تسجيل الدخول عبر Google مفعل حالياً لهذا النموذج. يمكن تفعيل البريد الإلكتروني وكلمة المرور من إعدادات Firebase Console.</string>
+    <string name="continue_as_guest">استكشاف التطبيق كزائر</string>
+    <string name="guest_mode_notice">يمكنك تصفح المطاعم التجريبية فوراً، وتسجيل الدخول بحساب Google وقتما تشاء لحفظ ملفك أو المفضلة.</string>
+    <string name="privacy_summary_title">بيانات أقل وتحكم كامل</string>
+    <string name="privacy_summary_body">يحفظ طبقلي تفضيلاتك الغذائية والمطاعم المفضلة وقيم الخطة الاختيارية فقط. يمكنك تعديل بياناتك أو حذف حسابك في أي وقت.</string>
+    <string name="auth_error_generic">تعذر إتمام تسجيل الدخول. يرجى المحاولة مرة أخرى.</string>
+    <string name="auth_cancelled">تم إلغاء تسجيل الدخول. اضغط على المتابعة باستخدام Google عندما تكون مستعداً.</string>
+    <string name="guest_save_required_title">مطلوب حساب للحفظ</string>
+    <string name="guest_save_required_body">سجّل الدخول بحساب Google لحفظ ملفك الشخصي وخطتك الغذائية ومطاعمك المفضلة.</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">رجوع</string>
+    <string name="action_continue">متابعة</string>
+    <string name="action_finish">إنهاء الإعداد</string>
+    <string name="action_skip">تخطي</string>
+    <string name="action_save">حفظ التغييرات</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_clear_filters">مسح الفلاتر</string>
+    <string name="currency_egp">%1$d ج.م</string>
+    <string name="price_range_egp">%1$d–%2$d ج.م</string>
+    <string name="distance_km">%1$.1f كم</string>
+    <string name="step_progress">الخطوة %1$d من %2$d</string>
+
+    <!-- Onboarding Questions -->
+    <string name="onb_q1_title">بماذا تحب أن نساعدك؟</string>
+    <string name="onb_q1_subtitle">اختر هدفاً واحداً أو أكثر لتخصيص تجربتك في طبقلي.</string>
+    <string name="goal_find_plan">إيجاد وجبات تناسب خطتي</string>
+    <string name="goal_compare_choices">مقارنة خيارات المطاعم</string>
+    <string name="goal_discover_nearby">اكتشاف مطاعم قريبة مني</string>
+    <string name="goal_other">أخرى</string>
+    <string name="goal_other_hint">أخبرنا بما تبحث عنه</string>
+
+    <string name="onb_q2_title">كم مرة تأكل خارج المنزل أسبوعياً؟</string>
+    <string name="freq_rarely">نادراً (١–٢ مرة شهرياً)</string>
+    <string name="freq_one_two">١–٢ مرة أسبوعياً</string>
+    <string name="freq_three_five">٣–٥ مرات أسبوعياً</string>
+    <string name="freq_most_days">معظم أيام الأسبوع</string>
+
+    <string name="onb_q3_title">عند الأكل بالخارج، ما الجزء الأصعب؟</string>
+    <string name="hard_matching_plan">إيجاد وجبات تناسب خطتي</string>
+    <string name="hard_ingredients">معرفة المكونات والصوصات المخفية</string>
+    <string name="hard_social">الاختيار مع العائلة أو الأصدقاء</string>
+    <string name="hard_budget_distance">الموازنة بين السعر والطعم والمسافة</string>
+
+    <string name="onb_q4_title">كيف تختار طلبك عادةً؟</string>
+    <string name="order_cravings">حسب ما أشتهيه في اللحظة</string>
+    <string name="order_favorites">أصناف مفضلة أعرفها مسبقاً</string>
+    <string name="order_price_portion">حسب السعر وحجم الوجبة</string>
+    <string name="order_nutrition">حسب المكونات والمعلومات الغذائية</string>
+
+    <string name="onb_q5_title">ما الخطة الغذائية التي تتبعها؟</string>
+    <string name="plan_professional">لدي خطة من مختص مؤهل</string>
+    <string name="plan_exploring">أستكشف الخيارات المتاحة</string>
+    <string name="plan_balanced">أكل متوازن يومياً</string>
+    <string name="plan_prefer_not">أفضل عدم التحديد</string>
+
+    <string name="onb_q6_title">ما أسلوب الأكل أو المتطلبات الغذائية التي يجب مراعاتها؟</string>
+    <string name="style_no_specific">لا توجد قيود محددة</string>
+    <string name="style_vegetarian">نباتي</string>
+    <string name="style_vegan">نباتي صرف (فيجن)</string>
+    <string name="style_pescatarian">نباتي مع أسماك</string>
+    <string name="style_high_protein">تركيز أعلى على البروتين</string>
+    <string name="style_lower_carb">كربوهيدرات أقل</string>
+    <string name="style_mediterranean">نظام البحر المتوسط</string>
+    <string name="style_gluten_conscious">انتباه للجلوتين</string>
+    <string name="style_dairy_conscious">انتباه لمنتجات الألبان</string>
+
+    <string name="onb_q7_title">اختر مطاعمك المفضلة</string>
+    <string name="onb_q7_subtitle">اختر مطعماً واحداً أو أكثر مما تفضله.</string>
+
+    <string name="onb_q8_title">ما أنواع الأطعمة التي تحبها؟</string>
+    <string name="onb_q8_subtitle">افتح أي فئة لاختيار الأطعمة المفضلة، أو تخطَّ الفئات التي لا تريد الإجابة عنها.</string>
+    <string name="food_cat_selected_count">%1$d مختارة</string>
+    <string name="food_cat_optional_hint">اضغط للفتح</string>
+    <string name="cat_main_dishes">أطباق رئيسية</string>
+    <string name="cat_proteins">بروتينات ومشويات</string>
+    <string name="cat_breakfast">فطار</string>
+    <string name="cat_sides">مقبلات وجانبية</string>
+    <string name="cat_drinks">مشروبات</string>
+    <string name="cat_dessert">حلويات</string>
+
+    <string name="onb_q9_title">ما الأطعمة أو المكونات التي تتجنبها؟</string>
+    <string name="onb_q9_subtitle">اختر الحساسيات أو عدم التحمل أو المكونات المراد استبعادها.</string>
+    <string name="avoid_peanuts">فول سوداني</string>
+    <string name="avoid_tree_nuts">مكسرات</string>
+    <string name="avoid_sesame">سمسم / طحينة</string>
+    <string name="avoid_dairy">ألبان / لاكتوز</string>
+    <string name="avoid_eggs">بيض</string>
+    <string name="avoid_gluten">قمح / جلوتين</string>
+    <string name="avoid_soy">صويا</string>
+    <string name="avoid_shellfish">قشريات بحرية</string>
+    <string name="avoid_fish">أسماك</string>
+    <string name="avoid_spicy">طعام حار جداً</string>
+    <string name="avoid_red_meat">لحوم حمراء</string>
+    <string name="allergen_notice_title">تنبيه الحساسية وتلامس المكونات</string>
+    <string name="allergen_notice_body">يجب دائماً تأكيد معلومات مسببات الحساسية مباشرة مع المطعم قبل الطلب، فقد توجد احتمالات تلامس في المطابخ المشتركة.</string>
+
+    <!-- Birth Year & Guardian Permission -->
+    <string name="birth_year_title">ما تاريخ ميلادك؟</string>
+    <string name="birth_year_subtitle">اختر اليوم والشهر وسنة الميلاد.</string>
+    <string name="dob_day_label">اليوم</string>
+    <string name="dob_month_label">الشهر</string>
+    <string name="dob_year_label">السنة</string>
+    <string name="birth_year_label">سنة الميلاد</string>
+    <string name="birth_year_select_prompt">اختر تاريخ الميلاد</string>
+    <string name="birth_year_under18_hint">إذا كان عمرك أقل من 18 عاماً، فستحتاج إلى إذن من أحد الوالدين أو الوصي القانوني.</string>
+    <string name="guardian_checkbox_label">لقد منحني أحد الوالدين أو الوصي القانوني الإذن لاستخدام تطبيق طبقلي.</string>
+    <string name="guardian_clarity_note">تحديد هذا الخيار يؤكد حصولك على الإذن لتصفح المطاعم وتحديد تفضيلات الأكل، ولا يُعد تحققاً مستقلاً من هوية ولي الأمر.</string>
+    <string name="under18_ready_title">أنت جاهز للاستكشاف</string>
+    <string name="under18_nutrition_notice">للحصول على أهداف تغذية أثناء كونك دون سن 18 عاماً، اتبع إرشادات ولي أمرك وأخصائي رعاية صحية مؤهل.</string>
+    <string name="under18_pro_plan_title">اختياري: أدخل قيم الخطة من المختص المؤهل</string>
+    <string name="under18_pro_plan_subtitle">إذا زودك مختص رعاية صحية مؤهل بأرقام لترشيح القوائم، يمكنك إدخالها هنا. تُحفظ كبيانات مدخلة من المستخدم وتُستخدم للفلترة فقط.</string>
+    <string name="guardian_required_error">يرجى تأكيد إذن ولي الأمر أو الوصي القانوني للمتابعة.</string>
+
+    <!-- Adult Nutrition Setup (18+) -->
+    <string name="adult_setup_title">أهداف التغذية (للبالغين 18+)</string>
+    <string name="adult_setup_subtitle">طبقلي ليس طبيباً أو أخصائي تغذية. اختر الطريقة التي تناسبك للمتابعة.</string>
+    <string name="adult_mode_professional">استخدام خطة من مختص مؤهل</string>
+    <string name="adult_mode_professional_sub">إدخال السعرات والماكروز المتوفرة لديك</string>
+    <string name="adult_mode_estimate">حساب تقدير للبالغين</string>
+    <string name="adult_mode_estimate_sub">يستخدم معادلات قياسية مع إمكانية التعديل</string>
+    <string name="adult_mode_skip">التصفح بدون أهداف حالياً</string>
+    <string name="adult_mode_skip_sub">التركيز على التفضيلات والقوائم المحلية</string>
+    <string name="adult_height_title">كم طولك؟</string>
+    <string name="adult_current_weight_title">ما وزنك الحالي؟</string>
+    <string name="adult_goal_weight_title">ما الوزن المستهدف؟</string>
+    <string name="adult_timeline_title">المدة الزمنية</string>
+    <string name="adult_activity_title">ما مستوى نشاطك؟</string>
+    <string name="adult_gender_title">اختر النوع</string>
+    <string name="adult_estimate_review_title">تقديرك للبالغين</string>
+    <string name="unit_cm_value">%1$d سم</string>
+    <string name="unit_kg_value">%1$.1f كجم</string>
+    <string name="timeline_4_weeks">٤ أسابيع</string>
+    <string name="timeline_8_weeks">٨ أسابيع</string>
+    <string name="timeline_12_weeks">١٢ أسبوعاً</string>
+    <string name="timeline_16_weeks">١٦ أسبوعاً</string>
+    <string name="timeline_24_weeks">٢٤ أسبوعاً</string>
+    <string name="timeline_maintain">الحفاظ على الوزن / بدون مدة</string>
+    <string name="field_height_cm">الطول (سم)</string>
+    <string name="field_height_why">يُستخدم في معادلات الطاقة القياسية مع الوزن.</string>
+    <string name="field_current_weight_kg">الوزن الحالي (كجم)</string>
+    <string name="field_current_weight_why">يُستخدم لتقدير الاحتياج اليومي الأساسي للطاقة.</string>
+    <string name="field_goal_weight_kg">الوزن المستهدف (كجم)</string>
+    <string name="field_goal_weight_why">يساعد في التأكد من أن وتيرة التغيير آمنة وواقعية.</string>
+    <string name="field_timeline_weeks">المدة الزمنية (بالأسابيع)</string>
+    <string name="field_timeline_why">يُستخدم للتأكد من أن التغيير الأسبوعي تدريجي وآمن.</string>
+    <string name="field_activity_level">مستوى النشاط</string>
+    <string name="field_gender_optional">النوع لمعادلة الحرق (اختياري)</string>
+    <string name="field_gender_why">تتضمن معادلة ميفلين-سانت جيور ثابتاً للنوع؛ اختيار «أفضل عدم التحديد» يستخدم قيمة وسطية محايدة.</string>
+    <string name="gender_prefer_not">أفضل عدم التحديد</string>
+    <string name="gender_female">أنثى</string>
+    <string name="gender_male">ذكر</string>
+    <string name="activity_sedentary">عمل مكتبي / قليل الحركة</string>
+    <string name="activity_light">نشاط خفيف (١–٢ يوم أسبوعياً)</string>
+    <string name="activity_moderate">نشاط متوسط (٣–٤ أيام أسبوعياً)</string>
+    <string name="activity_active">نشط (٥+ أيام أسبوعياً)</string>
+    <string name="activity_very_active">نشط جداً / عمل بدني</string>
+    <string name="calculate_estimate_btn">احسب التقدير للبالغين</string>
+    <string name="unsafe_goal_title">دعنا نتريث في حساب الهدف</string>
+    <string name="unsafe_goal_body">الوزن المستهدف أو المدة المدخلة تشير إلى تغير سريع أو سعرات منخفضة جداً. حرصاً على سلامتك، لا يحسب طبقلي أهدافاً قاسية—ننصح باستشارة طبيب أو أخصائي تغذية مؤهل.</string>
+    <string name="estimate_disclaimer">هذه القيم تقديرية فقط وقد تختلف عن احتياجك الفعلي. يمكنك تعديلها أو استبدالها بخطة من مختص مؤهل في أي وقت.</string>
+    <string name="field_calories">السعرات اليومية (سعر حراري)</string>
+    <string name="field_protein">البروتين (جم)</string>
+    <string name="field_carbs">الكربوهيدرات (جم)</string>
+    <string name="field_fat">الدهون (جم)</string>
+    <string name="validation_height_error">أدخل طولاً بين 120 و230 سم.</string>
+    <string name="validation_weight_error">أدخل وزناً بين 35 و250 كجم.</string>
+    <string name="validation_timeline_error">أدخل مدة بين 1 و104 أسبوعاً.</string>
+    <string name="validation_calories_error">أدخل سعرات بين 1000 و6000 سعر حراري.</string>
+
+    <!-- Provenance Labels -->
+    <string name="label_verified_restaurant">بيانات مطعم موثقة</string>
+    <string name="label_geoapify_osm">أماكن قريبة فعلية (OSM)</string>
+    <string name="label_calculated_recipe">تقدير محسوب من وصفة</string>
+    <string name="label_user_entered">مدخل من المستخدم (غير موثق طبياً)</string>
+    <string name="label_estimated">تقدير تقريبي (ليس نصيحة طبية)</string>
+    <string name="label_demo_data">بيانات تجريبية</string>
+    <string name="label_scanned_unverified">من صورة قائمة (غير مؤكد)</string>
+
+    <string name="provenance_explain_verified">مقدمة مباشرة من المطعم أو دليله الغذائي المنشور.</string>
+    <string name="provenance_explain_geoapify">بيانات أماكن فعلية عبر Geoapify ومساهمي OpenStreetMap. قوائم الأطباق والسعرات غير متضمنة.</string>
+    <string name="provenance_explain_calculated">محسوبة من وصفة قياسية؛ وقد يختلف التحضير وحجم الحصة الفعلي في المطعم.</string>
+    <string name="provenance_explain_user">أدخلتها بنفسك لتصفية القوائم فقط، وليست موثقة بشكل مستقل.</string>
+    <string name="provenance_explain_estimated">قيمة تقديرية بمعادلات قياسية وقد تختلف المكونات والحصص الفعلية.</string>
+    <string name="provenance_explain_demo">بيانات نموذجية تجريبية للاستعراض والمقارنة فقط.</string>
+    <string name="provenance_explain_scanned">تمت قراءة اسم الطبق من صورة قائمة. المكونات وحجم الحصة والسعرات غير مؤكدة من الصورة.</string>
+    <string name="provenance_explain_unavailable">لا تتوفر بيانات غذائية موثوقة لهذا الصنف حالياً.</string>
+
+    <!-- Discovery & Maps -->
+    <string name="discover_title">استكشف</string>
+    <string name="search_area_hint">ابحث عن منطقة أو مطعم في مصر</string>
+    <string name="view_list">قائمة</string>
+    <string name="view_map">خريطة</string>
+    <string name="use_my_location">موقعي</string>
+    <string name="action_refresh_location">تحديث الموقع</string>
+    <string name="loading_obtaining_location">جارٍ تحديد موقعك الحالي…</string>
+    <string name="loading_nearby_places">جارٍ البحث عن أماكن قريبة…</string>
+    <string name="searching_near_area">جارٍ البحث بالقرب من %1$s</string>
+    <string name="searching_near_coordinates">جارٍ البحث بالقرب من %.4f, %.4f</string>
+    <string name="searching_query_in_egypt">نتائج البحث في مصر عن «%1$s»</string>
+    <string name="reverse_geocode_unavailable">اسم المنطقة غير متوفر لهذه الإحداثيات</string>
+    <string name="radius_km_pill">%1$d كم</string>
+    <string name="location_permission_banner">اسمح بالوصول إلى الموقع للبحث بالقرب منك في مصر، أو اختر منطقة مصرية أدناه.</string>
+    <string name="location_denied_banner">تم رفض إذن الموقع. يرجى اختيار منطقة مصرية أدناه أو البحث عنها أعلاه.</string>
+    <string name="location_unavailable_banner">تعذر الحصول على موقعك الحالي الآن. اضغط تحديث الموقع أو اختر منطقة مصرية أدناه.</string>
+    <string name="location_imprecise_banner">دقة الموقع المستلمة غير كافية (%1$s). اسمح بالموقع الدقيق أو اختر منطقة مصرية أدناه.</string>
+    <string name="location_outside_egypt_banner">تطبيق طبقلي يبحث عن المطاعم داخل مصر فقط. إحداثياتك الحالية خارج مصر—يرجى اختيار منطقة مصرية أدناه.</string>
+    <string name="area_not_found_banner">تعذر العثور على «%1$s» في مصر. اختر منطقة مصرية أدناه أو فعّل الموقع.</string>
+    <string name="location_prompt_title">اختر منطقة في مصر</string>
+    <string name="location_prompt_choose_area">ابحث عن منطقة أو مطعم في مصر أعلاه، أو اختر منطقة:</string>
+    <string name="no_matching_restaurants_egypt">لم يتم العثور على مطاعم مطابقة في مصر</string>
+    <string name="no_matching_restaurants_egypt_body">لم يتم العثور على أماكن مطابقة في مصر لـ «%1$s». جرّب اسماً آخر أو اختر منطقة مصرية أدناه.</string>
+    <string name="demo_data_banner">وضع الكتالوج التجريبي: عرض مطاعم نموذجية ضمن %1$d كم من %2$s (ليست نتائج مباشرة).</string>
+    <string name="switch_to_live_search_btn">استخدام بحث Geoapify المباشر</string>
+    <string name="browse_demo_areas_btn">تصفح المناطق التجريبية (بيانات نموذجية)</string>
+    <string name="choose_another_area_btn">اختيار منطقة أخرى</string>
+    <string name="expand_radius_btn">توسيع إلى %1$d كم</string>
+    <string name="osm_attribution_text">© OpenStreetMap contributors</string>
+    <string name="geoapify_osm_attribution_text">Powered by Geoapify • © OpenStreetMap contributors</string>
+    <string name="map_demo_pins_badge">مواقع مطاعم تجريبية</string>
+    <string name="map_live_pins_badge">أماكن قريبة</string>
+    <string name="map_demo_pin_prefix">تجريبي</string>
+    <string name="osm_prototype_usage_notice">تستخدم الخريطة بيانات OpenStreetMap عبر MapLibre. لا تعتمد على خوادم OpenStreetMap العامة للاستخدام الكثيف أو الإنتاجي.</string>
+    <string name="map_tile_offline_notice">تعذر تحميل مربعات الخريطة حالياً. تظل الدبابيس وقائمة الأماكن متاحة.</string>
+    <string name="map_zoom_in_cd">تكبير الخريطة</string>
+    <string name="map_zoom_out_cd">تصغير الخريطة</string>
+    <string name="map_recenter_cd">إعادة توسيط الخريطة</string>
+    <string name="filter_favorites_only">المفضلة</string>
+    <string name="filter_open_now">مفتوح الآن</string>
+    <string name="filter_distance">نطاق البحث</string>
+    <string name="filter_price">الفئة السعرية</string>
+    <string name="filter_cuisine">المطبخ</string>
+    <string name="status_open">مفتوح الآن</string>
+    <string name="status_closed">مغلق</string>
+    <string name="status_hours_unknown">ساعات العمل غير متوفرة</string>
+    <string name="empty_restaurants_title">لم يتم العثور على أماكن قريبة</string>
+    <string name="empty_restaurants_body">لا توجد أماكن ضمن %1$d كم من %2$s. وسّع نطاق البحث أو اختر منطقة أخرى.</string>
+
+    <!-- Restaurant & Menu Details -->
+    <string name="open_in_maps">فتح في الخرائط</string>
+    <string name="call_restaurant">اتصال</string>
+    <string name="visit_website">الموقع</string>
+    <string name="menu_section_title">خيارات القائمة</string>
+    <string name="portion_label">حجم الحصة: %1$s</string>
+    <string name="ingredients_label">المكونات: %1$s</string>
+    <string name="nutrition_unavailable">المعلومات الغذائية غير متوفرة</string>
+    <string name="nutrition_hidden_placeholder">تم إخفاء التفاصيل الغذائية (يمكنك إظهارها من تبويب لك أو حسابي)</string>
+    <string name="compare_with_plan">مقارنة بالخطة</string>
+    <string name="compare_sheet_title">الوجبة مقارنة بأهدافك المحفوظة</string>
+    <string name="compare_no_plan">لا توجد أهداف محفوظة بعد. أضف خطتك من المختص أو التقدير للبالغين من حسابي للمقارنة.</string>
+    <string name="compare_share_of_day">%1$d%% من الهدف اليومي</string>
+    <string name="customization_title">أفكار عملية لتعديل الطلب</string>
+    <string name="nutrition_macros_format">%1$d سعر • %2$dجم بروتين • %3$dجم كارب • %4$dجم دهون</string>
+    <string name="nutrition_badge_verified">موثق</string>
+    <string name="nutrition_badge_estimated">تقديري</string>
+    <string name="nutrition_macros_approx_format">~%1$d سعر • ~%2$dجم بروتين • ~%3$dجم كارب • ~%4$dجم دهون (تقريباً)</string>
+    <string name="nutrition_macros_range_format">~%1$d–%2$d سعر (تقريباً) • %3$d–%4$dجم بروتين • %5$d–%6$dجم كارب • %7$d–%8$dجم دهون</string>
+    <string name="nutrition_estimate_vary_note">قيم تقديرية — تختلف أحجام الحصص ووصفات المطاعم. للمعلومات فقط وليست نصيحة طبية.</string>
+    <string name="nutrition_verified_info_note">معلومات غذائية إرشادية من مصدر مصري موثق.</string>
+    <string name="nutrition_source_label">المصدر: %1$s</string>
+    <string name="nutrition_market_label">السوق: %1$s</string>
+    <string name="nutrition_serving_label">حجم الحصة: %1$s</string>
+    <string name="nutrition_updated_label">تاريخ التحديث: %1$s</string>
+    <string name="menu_scraped_updated_label">تحديث القائمة: %1$s</string>
+    <string name="nutrition_loading_status">جارٍ التحقق من القيم الغذائية…</string>
+    <string name="nutrition_refresh_btn">تحديث القيم</string>
+    <string name="nutrition_check_btn">تقدير القيم الغذائية</string>
+    <string name="nutrition_stale_label">قد تكون قديمة</string>
+
+    <!-- Cravings & Discovery Filters -->
+    <string name="craving_section_title">المزاج أو المناسبة</string>
+    <string name="craving_savory">شيء مالح</string>
+    <string name="craving_quick_meal">وجبة سريعة</string>
+    <string name="craving_light_fresh">خفيف وطازج</string>
+    <string name="craving_hearty">وجبة مشبعة</string>
+    <string name="craving_dessert">حلويات</string>
+    <string name="filter_button_label">فلاتر</string>
+    <string name="filter_button_count">فلاتر (%1$d)</string>
+    <string name="filter_saved_preferences">تفضيلاتي المحفوظة</string>
+    <string name="filter_restaurant">المطعم</string>
+    <string name="filter_all_restaurants">كل المطاعم</string>
+    <string name="filter_food_category">فئة الطعام</string>
+    <string name="filter_all_categories">كل الفئات</string>
+    <string name="filter_all_cuisines">كل المطابخ</string>
+    <string name="filter_all_prices">كل الأسعار</string>
+    <string name="filter_area_label">المنطقة أو الحي أو المدينة في مصر</string>
+    <string name="filter_area_placeholder">مثل الزمالك، المعادي، العبور</string>
+
+    <!-- Recommendations & Meal Actions -->
+    <string name="for_you_title">وجبات مقترحة لك</string>
+    <string name="for_you_subtitle_adult">مرتبطة بتفضيلاتك والمكونات التي تتجنبها وأهدافك المحفوظة.</string>
+    <string name="for_you_subtitle_under18">مرتبطة بتفضيلاتك الغذائية وأي خطة أدخلتها من مختص مؤهل.</string>
+    <string name="hide_nutrition_toggle">إخفاء التفاصيل الغذائية</string>
+    <string name="empty_recommendations_title">لا توجد وجبات مطابقة لكل الفلاتر</string>
+    <string name="empty_recommendations_body">عدّل فلاتر الفئة أو المزاج أو النطاق أو المكونات المستبعدة لاستكشاف مزيد من الخيارات.</string>
+    <string name="for_you_live_no_menus_title">تم العثور على أماكن قريبة—القوائم تحتاج إلى بحث أو فحص</string>
+    <string name="for_you_live_no_menus_body">بيانات Geoapify المباشرة لا تتضمن قوائم الأطباق أو السعرات بعد. ابحث أو افحص قائمة في تبويب فحص القائمة، أو استعرض القوائم التجريبية ضمن نطاق البحث.</string>
+    <string name="open_menu_scan_btn">فتح فحص القائمة</string>
+    <string name="save_meal_action">حفظ الوجبة</string>
+    <string name="saved_meal_badge">وجبة محفوظة</string>
+    <string name="save_restaurant_cd">حفظ المطعم</string>
+    <string name="feedback_useful">مفيد</string>
+    <string name="feedback_useful_active">تم التحديد كمفيد</string>
+    <string name="feedback_not_for_me">لا يناسبني</string>
+
+    <!-- Menu Lookup & Photo Scan -->
+    <string name="menu_scan_title">البحث وفحص القوائم</string>
+    <string name="menu_scan_subtitle">ابحث عن مطعم أو طبق، أو ارفع صورة قائمة لمراجعة الأطباق الظاهرة قبل مطابقتها.</string>
+    <string name="menu_manual_search_hint">ابحث باسم المطعم أو الطبق (مثل شاورما، زوبا)</string>
+    <string name="menu_manual_results_title">أطباق وقوائم مطابقة</string>
+    <string name="menu_photo_section_title">فحص صورة القائمة</string>
+    <string name="menu_photo_section_body">ارفع صورة واضحة لقائمة الطعام. يستخرج طبقلي أسماء الأطباق والأسعار الظاهرة فقط بدون تخمين المكونات أو السعرات.</string>
+    <string name="menu_pick_photo_btn">اختيار صورة قائمة</string>
+    <string name="menu_change_photo_btn">تغيير الصورة</string>
+    <string name="menu_analyze_photo_btn">استخراج الأطباق الظاهرة</string>
+    <string name="menu_analyzing_status">جاري قراءة أسماء الأطباق الظاهرة من الصورة…</string>
+    <string name="menu_review_title">راجع الأطباق المستخرجة قبل استخدامها</string>
+    <string name="menu_review_disclaimer">الصور لا تكشف المكونات المخفية أو الزيوت أو الأوزان أو السعرات. ألغِ تحديد ما لا تحتاجه أو عدّل الأسماء أدناه.</string>
+    <string name="menu_review_restaurant_guess">المطعم المحتمل في الصورة: %1$s</string>
+    <string name="menu_review_link_restaurant">مطابقة مع مطعم (اختياري)</string>
+    <string name="menu_review_dish_hint">اسم الطبق</string>
+    <string name="menu_review_use_btn">استخدام %1$d أصناف مختارة</string>
+    <string name="menu_review_empty">لم يتم رصد أسماء أطباق واضحة. جرّب صورة أوضح أو ابحث/أضف الطبق يدوياً أدناه.</string>
+    <string name="menu_confirmed_title">الأصناف التي تمت مراجعتها</string>
+    <string name="menu_matched_badge">مطابق لقائمة متوفرة</string>
+    <string name="menu_unverified_badge">صنف من صورة (تفاصيله غير متوفرة)</string>
+    <string name="menu_manual_fallback_title">فحص طبق يدوياً</string>
+    <string name="menu_manual_fallback_hint">اكتب اسم طبق من القائمة</string>
+    <string name="menu_manual_fallback_btn">فحص الطبق</string>
+    <string name="menu_scan_error_prefix">تعذر فحص الصورة تلقائياً. استخدم البحث اليدوي أو أضف طبقاً أدناه. (%1$s)</string>
+
+    <!-- Meal Detail Screen -->
+    <string name="meal_detail_title">تفاصيل الوجبة</string>
+    <string name="meal_why_suggested_title">لماذا يظهر هذا الخيار</string>
+    <string name="meal_portion_title">معلومات الحصة</string>
+    <string name="meal_portion_unavailable">حجم الحصة أو وزنها غير متوفر</string>
+    <string name="meal_ingredients_title">المكونات المعروفة</string>
+    <string name="meal_ingredients_unavailable">قائمة المكونات التفصيلية غير متوفرة</string>
+    <string name="meal_nutrition_section_title">القيم الغذائية</string>
+    <string name="meal_nutrition_source_title">مصدر البيانات وموثوقيتها</string>
+    <string name="meal_plan_compare_title">المقارنة مع خطتك المحفوظة</string>
+    <string name="meal_view_restaurant_btn">عرض قائمة المطعم</string>
+    <string name="meal_fiber_grams">الألياف: %1$d جم</string>
+    <string name="meal_price_unavailable">السعر غير متوفر</string>
+    <string name="meal_save_btn">حفظ الوجبة</string>
+    <string name="meal_saved_btn">تم حفظ الوجبة</string>
+
+    <!-- Saved -->
+    <string name="saved_title">المحفوظة والخطة</string>
+    <string name="saved_meals_section_title">الوجبات المحفوظة</string>
+    <string name="saved_meals_empty_title">لا توجد وجبات محفوظة بعد</string>
+    <string name="saved_meals_empty_body">اضغط على أيقونة الحفظ في أي وجبة بصفحة لك أو تفاصيل الوجبة للرجوع إليها بسهولة.</string>
+    <string name="saved_restaurants_section_title">المطاعم المحفوظة</string>
+    <string name="saved_empty_title">لا توجد مطاعم محفوظة بعد</string>
+    <string name="saved_empty_body">اضغط على أيقونة القلب في أي مطعم لحفظه والوصول إليه بسرعة.</string>
+    <string name="saved_plan_card_title">قيم خطتك الحالية</string>
+    <string name="remove_saved_meal_cd">إزالة الوجبة المحفوظة</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">الملف الشخصي والإعدادات</string>
+    <string name="language_section_title">اللغة / Language</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+    <string name="preferences_section_title">التفضيلات الغذائية والخطة</string>
+    <string name="quick_edit_preferences_btn">تعديل سريع للتفضيلات والمستبعدات</string>
+    <string name="quick_edit_favorites_btn">تعديل سريع للمطاعم المفضلة</string>
+    <string name="quick_edit_preferences_title">تعديل سريع للتفضيلات</string>
+    <string name="quick_edit_favorites_title">المطاعم المفضلة</string>
+    <string name="quick_edit_styles_label">أسلوب الأكل</string>
+    <string name="quick_edit_avoid_label">مكونات يجب تجنبها</string>
+    <string name="edit_onboarding_btn">إعادة أسئلة الإعداد الكاملة</string>
+    <string name="edit_plan_btn">تعديل قيم الخطة الغذائية</string>
+    <string name="feedback_summary_title">تفاعلك مع الاقتراحات</string>
+    <string name="feedback_summary_counts">%1$d مفيدة • %2$d مستبعدة</string>
+    <string name="feedback_reset_btn">إعادة ضبط تقييمات الوجبات</string>
+    <string name="privacy_section_title">كيف يستخدم طبقلي بياناتك</string>
+    <string name="privacy_location_explain">• الموقع: يُستخدم فقط عند موافقتك للبحث عن المطاعم القريبة، ويمكنك البحث يدوياً بالمنطقة في أي وقت.</string>
+    <string name="privacy_account_explain">• الحساب: يُستخدم لتسجيل الدخول عبر Google وحفظ تفضيلاتك ومطاعمك المفضلة.</string>
+    <string name="privacy_nutrition_explain">• التغذية والعمر: تاريخ الميلاد يحدد الحاجة لإذن ولي الأمر. الحسابات دون 18 عاماً لا تحسب أهداف وزن أو سعرات. تقديرات البالغين تعتمد معادلات قياسية وليست نصيحة طبية.</string>
+    <string name="sign_out_btn">تسجيل الخروج</string>
+    <string name="delete_account_btn">حذف الحساب وبيانات الملف</string>
+    <string name="delete_confirm_title">هل تريد حذف حسابك؟</string>
+    <string name="delete_confirm_body">سيؤدي هذا إلى حذف ملفك الشخصي وتفضيلاتك ومطاعمك المفضلة نهائياً من السحابة وحذف حسابك.</string>
+    <string name="delete_confirm_action">حذف نهائي</string>
+    <string name="delete_reauth_required">لأسباب أمنية، يرجى تسجيل الخروج ثم إعادة الدخول بحساب Google قبل حذف الحساب.</string>
+    <string name="account_guest_label">جلسة معاينة للزائر</string>
+    <string name="account_signed_in_as">مسجل الدخول باسم %1$s</string>
+</resources>

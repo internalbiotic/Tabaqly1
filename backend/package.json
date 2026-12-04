@@ -1,0 +1,14 @@
+{
+  "name": "tabaqly-nutrition-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal server-side nutrition resolution proxy for Tabaqly (Verified EG sources, optional FatSecret EG, Gemini ingredient breakdown + USDA FoodData Central calculation).",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test nutritionEngine.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,198 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidStringList(val, maxSize) {
+      return val is list && val.size() <= maxSize && (val.size() == 0 || val[0] is string);
+    }
+
+    function isValidUserProfile(data) {
+      return data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 &&
+             data.userId == request.auth.uid &&
+             (!('displayName' in data) || (data.displayName is string && data.displayName.size() <= 100)) &&
+             data.birthYear is int && data.birthYear >= 1900 && data.birthYear <= 2030 &&
+             (!('birthMonth' in data) || (data.birthMonth is int && data.birthMonth >= 1 && data.birthMonth <= 12)) &&
+             (!('birthDay' in data) || (data.birthDay is int && data.birthDay >= 1 && data.birthDay <= 31)) &&
+             data.underEighteen is bool &&
+             data.guardianPermissionGranted is bool &&
+             data.onboardingCompleted is bool &&
+             data.hideNutritionDetails is bool &&
+             data.languageCode in ['en', 'ar'] &&
+             (!('helpGoals' in data) || isValidStringList(data.helpGoals, 10)) &&
+             (!('diningFrequency' in data) || (data.diningFrequency is string && data.diningFrequency.size() <= 60)) &&
+             (!('hardestPart' in data) || (data.hardestPart is string && data.hardestPart.size() <= 100)) &&
+             (!('orderingHabit' in data) || (data.orderingHabit is string && data.orderingHabit.size() <= 100)) &&
+             (!('planSource' in data) || (data.planSource is string && data.planSource.size() <= 60)) &&
+             (!('eatingStyles' in data) || isValidStringList(data.eatingStyles, 15)) &&
+             (!('lovedCategories' in data) || isValidStringList(data.lovedCategories, 10)) &&
+             (!('lovedFoods' in data) || isValidStringList(data.lovedFoods, 40)) &&
+             (!('avoidedFoods' in data) || isValidStringList(data.avoidedFoods, 25)) &&
+             (!('usefulMealIds' in data) || isValidStringList(data.usefulMealIds, 50)) &&
+             (!('dislikedMealIds' in data) || isValidStringList(data.dislikedMealIds, 50)) &&
+             (!('preferredNeighborhood' in data) || (data.preferredNeighborhood is string && data.preferredNeighborhood.size() <= 80)) &&
+             (!('targetCalories' in data) || (data.targetCalories is int && data.targetCalories >= 600 && data.targetCalories <= 6000)) &&
+             (!('targetProteinG' in data) || (data.targetProteinG is int && data.targetProteinG >= 0 && data.targetProteinG <= 500)) &&
+             (!('targetCarbsG' in data) || (data.targetCarbsG is int && data.targetCarbsG >= 0 && data.targetCarbsG <= 900)) &&
+             (!('targetFatG' in data) || (data.targetFatG is int && data.targetFatG >= 0 && data.targetFatG <= 300)) &&
+             data.planLabel in ['NONE', 'USER_ENTERED', 'ESTIMATED'] &&
+             // Under-18 safety rule: never store an ESTIMATED plan for minors
+             (!data.underEighteen || data.planLabel != 'ESTIMATED');
+    }
+
+    function isValidFavoriteRestaurant(data, restaurantId) {
+      return data.restaurantId is string &&
+             data.restaurantId == restaurantId &&
+             data.restaurantNameEn is string && data.restaurantNameEn.size() >= 1 && data.restaurantNameEn.size() <= 120 &&
+             data.restaurantNameAr is string && data.restaurantNameAr.size() >= 1 && data.restaurantNameAr.size() <= 120 &&
+             data.cuisineEn is string && data.cuisineEn.size() >= 1 && data.cuisineEn.size() <= 80 &&
+             data.cuisineAr is string && data.cuisineAr.size() >= 1 && data.cuisineAr.size() <= 80 &&
+             data.neighborhoodEn is string && data.neighborhoodEn.size() >= 1 && data.neighborhoodEn.size() <= 80 &&
+             data.neighborhoodAr is string && data.neighborhoodAr.size() >= 1 && data.neighborhoodAr.size() <= 80 &&
+             data.demoData is bool;
+    }
+
+    function isValidSavedMeal(data, mealKey) {
+      return data.mealKey is string &&
+             data.mealKey == mealKey &&
+             data.mealId is string && data.mealId.size() >= 1 && data.mealId.size() <= 128 &&
+             data.restaurantId is string && data.restaurantId.size() >= 1 && data.restaurantId.size() <= 128 &&
+             data.mealNameEn is string && data.mealNameEn.size() >= 1 && data.mealNameEn.size() <= 160 &&
+             data.mealNameAr is string && data.mealNameAr.size() >= 1 && data.mealNameAr.size() <= 160 &&
+             data.restaurantNameEn is string && data.restaurantNameEn.size() >= 1 && data.restaurantNameEn.size() <= 120 &&
+             data.restaurantNameAr is string && data.restaurantNameAr.size() >= 1 && data.restaurantNameAr.size() <= 120 &&
+             data.category is string && data.category.size() >= 1 && data.category.size() <= 40 &&
+             (!('priceEgp' in data) || (data.priceEgp is int && data.priceEgp >= 0 && data.priceEgp <= 50000)) &&
+             (!('caloriesKcal' in data) || (data.caloriesKcal is int && data.caloriesKcal >= 0 && data.caloriesKcal <= 10000)) &&
+             data.demoData is bool;
+    }
+
+    match /users/{userId} {
+      allow get: if isOwner(userId) && isValidId(userId);
+      allow list: if false;
+
+      allow create: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       incoming().keys().hasAll([
+                         'userId', 'birthYear', 'underEighteen', 'guardianPermissionGranted',
+                         'onboardingCompleted', 'hideNutritionDetails', 'languageCode',
+                         'planLabel', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'displayName', 'birthYear', 'birthMonth', 'birthDay',
+                         'underEighteen', 'guardianPermissionGranted',
+                         'onboardingCompleted', 'hideNutritionDetails', 'languageCode',
+                         'helpGoals', 'diningFrequency', 'hardestPart', 'orderingHabit',
+                         'planSource', 'eatingStyles', 'lovedCategories', 'lovedFoods', 'avoidedFoods',
+                         'usefulMealIds', 'dislikedMealIds',
+                         'preferredNeighborhood', 'targetCalories', 'targetProteinG',
+                         'targetCarbsG', 'targetFatG', 'planLabel', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().createdAt is timestamp &&
+                       incoming().createdAt <= request.time &&
+                       incoming().updatedAt is timestamp &&
+                       incoming().updatedAt <= request.time &&
+                       isValidUserProfile(incoming());
+
+      allow update: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       isValidUserProfile(incoming()) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().updatedAt is timestamp &&
+                       incoming().updatedAt <= request.time &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'displayName', 'birthYear', 'birthMonth', 'birthDay',
+                         'underEighteen', 'guardianPermissionGranted',
+                         'onboardingCompleted', 'hideNutritionDetails', 'languageCode',
+                         'helpGoals', 'diningFrequency', 'hardestPart', 'orderingHabit',
+                         'planSource', 'eatingStyles', 'lovedCategories', 'lovedFoods', 'avoidedFoods',
+                         'usefulMealIds', 'dislikedMealIds',
+                         'preferredNeighborhood', 'targetCalories', 'targetProteinG',
+                         'targetCarbsG', 'targetFatG', 'planLabel', 'updatedAt'
+                       ]);
+
+      allow delete: if isOwner(userId) && isValidId(userId);
+
+      match /favorites/{restaurantId} {
+        allow get: if isOwner(userId) && isValidId(restaurantId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+                         isValidId(restaurantId) &&
+                         incoming().keys().hasAll([
+                           'restaurantId', 'restaurantNameEn', 'restaurantNameAr',
+                           'cuisineEn', 'cuisineAr', 'neighborhoodEn', 'neighborhoodAr',
+                           'demoData', 'createdAt'
+                         ]) &&
+                         incoming().keys().hasOnly([
+                           'restaurantId', 'restaurantNameEn', 'restaurantNameAr',
+                           'cuisineEn', 'cuisineAr', 'neighborhoodEn', 'neighborhoodAr',
+                           'demoData', 'createdAt'
+                         ]) &&
+                         incoming().createdAt is timestamp &&
+                         incoming().createdAt <= request.time &&
+                         isValidFavoriteRestaurant(incoming(), restaurantId);
+
+        allow update: if isOwner(userId) &&
+                         isValidId(restaurantId) &&
+                         isValidFavoriteRestaurant(incoming(), restaurantId) &&
+                         incoming().restaurantId == existing().restaurantId &&
+                         incoming().createdAt == existing().createdAt &&
+                         incoming().diff(existing()).affectedKeys().hasOnly([
+                           'restaurantNameEn', 'restaurantNameAr', 'cuisineEn', 'cuisineAr',
+                           'neighborhoodEn', 'neighborhoodAr', 'demoData'
+                         ]);
+
+        allow delete: if isOwner(userId) && isValidId(restaurantId);
+      }
+
+      match /savedMeals/{mealKey} {
+        allow get: if isOwner(userId) && isValidId(mealKey);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+                         isValidId(mealKey) &&
+                         incoming().keys().hasAll([
+                           'mealKey', 'mealId', 'restaurantId', 'mealNameEn', 'mealNameAr',
+                           'restaurantNameEn', 'restaurantNameAr', 'category', 'demoData', 'createdAt'
+                         ]) &&
+                         incoming().keys().hasOnly([
+                           'mealKey', 'mealId', 'restaurantId', 'mealNameEn', 'mealNameAr',
+                           'restaurantNameEn', 'restaurantNameAr', 'category', 'priceEgp',
+                           'caloriesKcal', 'demoData', 'createdAt'
+                         ]) &&
+                         incoming().createdAt is timestamp &&
+                         incoming().createdAt <= request.time &&
+                         isValidSavedMeal(incoming(), mealKey);
+
+        allow delete: if isOwner(userId) && isValidId(mealKey);
+      }
+    }
+  }
+}
